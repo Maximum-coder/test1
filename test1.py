@@ -1,2 +1,2 @@
 print("привет")
-print('2')
+print(2)
